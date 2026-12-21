@@ -14,7 +14,7 @@ From this folder:
 docker compose up --build
 ```
 
-Then open [http://localhost:8080/](http://localhost:8080/).
+Then open [http://localhost:8088/](http://localhost:8088/).
 
 Stop it with:
 
