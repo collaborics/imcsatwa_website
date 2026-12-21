@@ -85,7 +85,7 @@ function render_header(string $title, string $description): void
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="<?= e($description) ?>">
-  <meta name="theme-color" content="#2471FB">
+  <meta name="theme-color" content="#2A6794">
   <title><?= e($fullTitle) ?></title>
   <link rel="icon" href="/favicon/favicon.ico">
   <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">

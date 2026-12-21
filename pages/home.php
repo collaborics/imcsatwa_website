@@ -75,7 +75,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
 <section class="section section-ink">
   <div class="wrap wrap-wide split">
     <div>
-      <p class="eyebrow" style="color:var(--secondary)">The clinic</p>
+      <p class="eyebrow" style="color:var(--secondary-on-dark)">The clinic</p>
       <h2 class="h2">Quality health care in Satwa.</h2>
       <p>Islamabad Medical Clinic is all set with qualified, professional and competent doctors, nurses and staff, providing a high quality and very affordable treatment to patients.</p>
       <div style="margin-top:2rem"><a class="btn btn-inverse" href="/about">About the clinic</a></div>
