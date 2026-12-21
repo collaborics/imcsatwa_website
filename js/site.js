@@ -1,84 +1,54 @@
 (function () {
-  var toggle = document.querySelector(".menu-toggle");
-  var nav = document.querySelector("#site-nav");
-  if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  const header = document.querySelector("[data-header]");
+  const menu = document.querySelector("[data-menu]");
+  const openBtn = document.querySelector("[data-open-menu]");
+  const closeBtn = document.querySelector("[data-close-menu]");
+
+  const onScroll = () => {
+    if (!header) return;
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  if (openBtn && menu) {
+    openBtn.addEventListener("click", () => menu.showModal());
+  }
+  if (closeBtn && menu) {
+    closeBtn.addEventListener("click", () => menu.close());
+  }
+  if (menu) {
+    menu.addEventListener("click", (event) => {
+      if (event.target === menu) menu.close();
     });
   }
 
-  var CLINIC = {
-    phoneDisplay: "+971 (04) 388 6432",
-    whatsapp: "971565402523",
-    email: "hr.imcsatwa@gmail.com"
-  };
-
-  function value(form, name) {
-    var field = form.elements[name];
-    return field ? String(field.value || "").trim() : "";
-  }
-
-  function showError(form, message) {
-    var box = form.querySelector(".error");
-    if (box) box.textContent = message || "";
-  }
-
-  function buildMessage(form) {
-    var lines = [
-      "Appointment or enquiry request from the Islamabad Medical Clinic website.",
-      "Name: " + value(form, "name"),
-      "Phone: " + value(form, "phone")
-    ];
-    if (value(form, "email")) lines.push("Email: " + value(form, "email"));
-    if (value(form, "service")) lines.push("Department: " + value(form, "service"));
-    if (value(form, "doctor")) lines.push("Doctor: " + value(form, "doctor"));
-    if (value(form, "date")) lines.push("Preferred date: " + value(form, "date"));
-    if (value(form, "message")) lines.push("Message: " + value(form, "message"));
-    lines.push("Please confirm availability. I have not included sensitive medical history.");
-    return lines.join("\n");
-  }
-
-  document.querySelectorAll("form[data-clinic-form]").forEach(function (form) {
-    var date = form.elements.date;
-    if (date) {
-      var today = new Date();
-      var iso = today.toISOString().slice(0, 10);
-      date.min = iso;
-    }
-
-    form.addEventListener("submit", function (event) {
+  document.querySelectorAll("[data-lead-form]").forEach((form) => {
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      showError(form, "");
-      var name = value(form, "name");
-      var phone = value(form, "phone");
-      var email = value(form, "email");
-      if (!name || !phone) {
-        showError(form, "Please enter your name and phone number.");
-        return;
+      const status = form.querySelector("[data-status]");
+      const data = new FormData(form);
+      if (status) status.textContent = "Sending…";
+      try {
+        const response = await fetch("/api/send-mail.php", {
+          method: "POST",
+          body: data,
+          headers: { Accept: "application/json" },
+        });
+        const payload = await response.json().catch(() => ({}));
+        if (response.ok && payload.ok) {
+          if (status) status.textContent = "Thank you. The clinic will contact you to confirm.";
+          form.reset();
+          return;
+        }
+      } catch (error) {
+        // Fall through to WhatsApp if mail is unavailable on the host.
       }
-      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showError(form, "Please enter a valid email address, or leave email blank.");
-        return;
-      }
-      if (form.dataset.clinicForm === "appointment" && !value(form, "service")) {
-        showError(form, "Please choose a department.");
-        return;
-      }
-
-      var text = buildMessage(form);
-      var result = form.querySelector(".form-result");
-      var wa = form.querySelector("[data-send-whatsapp]");
-      var mail = form.querySelector("[data-send-email]");
-      if (wa) {
-        wa.href = "https://wa.me/" + CLINIC.whatsapp + "?text=" + encodeURIComponent(text);
-      }
-      if (mail) {
-        mail.href = "mailto:" + CLINIC.email +
-          "?subject=" + encodeURIComponent("Clinic request from " + name) +
-          "&body=" + encodeURIComponent(text);
-      }
-      if (result) result.classList.add("show");
+      const lines = [];
+      data.forEach((value, key) => {
+        if (key !== "website" && String(value).trim()) lines.push(key + ": " + value);
+      });
+      window.location.href = "https://wa.me/971565402523?text=" + encodeURIComponent(lines.join("\n"));
     });
   });
 })();

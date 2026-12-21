@@ -2,9 +2,9 @@
 
 Website for Islamabad Medical Clinic LLC (Br.), Satwa, Dubai.
 
-The pages are plain HTML, CSS, and JavaScript, plus `index.php` so the homepage opens on ordinary PHP shared hosting. The server does not need Node or a build step.
+The layout follows the Clinova clinic theme: sticky header, display headings, page heroes, service cards, booking, patient information and a dark footer. Branding, colours and copy are Islamabad Medical Clinic, not Clinova.
 
-Clinic details follow the copy supplied for islamabadclinicsatwa.com.
+The site is PHP, HTML, CSS and JavaScript. Ordinary PHP shared hosting can serve it without Node.
 
 ## Run locally with Docker
 
@@ -24,23 +24,21 @@ docker compose down
 
 ## Upload to PHP shared hosting
 
-Upload these into the host's web root, usually `public_html`:
+Upload these into the host web root, usually `public_html`:
 
-- `index.php` and `index.html`
-- the other `.html` pages, including `404.html`
-- `.htaccess`
-- `css/`, `js/`, `images/`, `favicon/`, and `services/`
+- `index.php`, `.htaccess`
+- `includes/`, `pages/`, `api/`
+- `css/`, `js/`, `images/`, `favicon/`
 
-Do not upload `.git`, `Dockerfile`, `docker-compose.yml`, `docker/`, or `scripts/`. Those are only for local work.
+Do not upload `.git`, `Dockerfile`, `docker-compose.yml` or `docker/`.
 
-The homepage is `index.php`. Other pages stay as `.html` files and work on Apache.
+Pretty URLs such as `/about` and `/services/x-ray` need Apache `mod_rewrite`, which is enabled in the included `.htaccess`.
 
-Appointment and contact forms do not store submissions. They prepare a WhatsApp message to +971 56 540 2523 or an email to hr.imcsatwa@gmail.com.
+Appointment and contact forms try to email `hr.imcsatwa@gmail.com`. If the host cannot send mail, the form opens WhatsApp to +971 56 540 2523.
 
-## Rebuild pages
+## Clinic details
 
-Page HTML is generated from `scripts/build_pages.py`. This is only needed when editing that script, and it is not run on the hosting server.
-
-```bash
-python3 scripts/build_pages.py
-```
+- Phone: +971 (04) 388 6432
+- WhatsApp: +971 56 540 2523
+- Email: hr.imcsatwa@gmail.com
+- Address: Office No. 305, Back Side, Al Maya Building, Satwa, Dubai, UAE

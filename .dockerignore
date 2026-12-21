@@ -1,7 +1,6 @@
 .git
 .gitignore
 README.md
-scripts
 Dockerfile
 docker-compose.yml
 .dockerignore

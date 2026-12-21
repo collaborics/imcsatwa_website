@@ -1,24 +1,20 @@
-DirectoryIndex index.php index.html
-
-ErrorDocument 404 /404.html
-
+DirectoryIndex index.php
 Options -Indexes
+ErrorDocument 404 /index.php
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteBase /
   RewriteRule (^|/)\.git(/|$) - [F,L]
-  RewriteRule ^scripts(/|$) - [F,L]
-  RewriteRule ^docker(/|$) - [F,L]
-  RewriteRule ^(Dockerfile|docker-compose\.yml|\.dockerignore)$ - [F,L]
+  RewriteRule ^includes(/|$) - [F,L]
+  RewriteRule ^pages(/|$) - [F,L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.php [L]
 </IfModule>
 
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
 </IfModule>
-
-AddType text/html .html
-AddType text/css .css
-AddType application/javascript .js
-AddType image/svg+xml .svg
-AddType image/jpeg .jpg .jpeg
-AddType image/png .png
