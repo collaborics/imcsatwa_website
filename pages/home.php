@@ -17,7 +17,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
     </div>
     <figure>
       <div class="hero-photo">
-        <img class="hero-main" src="/images/doctor-main.png" alt="Doctor at Islamabad Medical Clinic" width="800" height="1200">
+        <img class="hero-main" src="/images/doctor-main.png" alt="Doctor at Islamabad Medical Clinic" width="649" height="1080">
         <div class="hero-thumbs">
           <img src="/images/xray.jpg" alt="Clinician reviewing an X-ray">
           <img src="/images/lab.jpg" alt="Laboratory bench">
