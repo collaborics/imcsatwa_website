@@ -119,6 +119,8 @@ function cta_section(string $title = 'When you are ready, we are here.', string 
 function render_header(string $title, string $description): void
 {
     $fullTitle = $title === CLINIC_NAME ? $title . ' | Dubai' : $title . ' | ' . CLINIC_NAME;
+    $cssFile = dirname(__DIR__) . '/css/theme.css';
+    $cssVersion = is_file($cssFile) ? (string) filemtime($cssFile) : '1';
     ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -133,7 +135,7 @@ function render_header(string $title, string $description): void
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="<?= e(url('/css/theme.css')) ?>">
+  <link rel="stylesheet" href="<?= e(url('/css/theme.css?v=' . $cssVersion)) ?>">
 </head>
 <body data-asset-prefix="<?= e(relative_prefix()) ?>">
   <a class="skip" href="#main">Skip to content</a>
