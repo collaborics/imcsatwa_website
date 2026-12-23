@@ -16,7 +16,7 @@ page_hero(
 ?>
 <section class="section">
   <div class="wrap wrap-narrow">
-    <form class="form panel" method="post" action="/api/send-mail.php" data-lead-form>
+    <form class="form panel" method="post" action="<?= e(url('/api/send-mail.php')) ?>" data-lead-form>
       <input type="hidden" name="form" value="appointment">
       <label class="hp">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
       <label>Your name <input name="name" required></label>

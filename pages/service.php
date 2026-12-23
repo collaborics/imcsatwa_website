@@ -20,9 +20,9 @@ page_hero(
     <div>
       <h2 class="h2">Overview</h2>
       <p class="muted"><?= e($service['name']) ?> is listed among the services at Islamabad Medical Clinic, Office No. 305, Back Side, Al Maya Building, Satwa, Dubai. Contact the clinic to confirm current availability. This page does not add prices, outcomes or other unverified details.</p>
-      <div style="margin-top:2rem"><a class="btn btn-primary" href="/book?service=<?= e($slug) ?>">Request an Appointment</a></div>
+      <div style="margin-top:2rem"><a class="btn btn-primary" href="<?= e(url('/book?service=' . $slug)) ?>">Request an Appointment</a></div>
     </div>
-    <div class="photo-round"><img src="<?= e($service['image']) ?>" alt="<?= e($service['alt']) ?>"></div>
+    <div class="photo-round"><img src="<?= e(url($service['image'])) ?>" alt="<?= e($service['alt']) ?>"></div>
   </div>
 </section>
 <section class="section section-cream">

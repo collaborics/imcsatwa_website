@@ -33,14 +33,14 @@ page_hero(
           <?php endforeach; ?>
         </dl>
       </div>
-      <p style="margin-top:1.25rem"><a class="btn btn-primary" href="/book">Request an Appointment</a></p>
+      <p style="margin-top:1.25rem"><a class="btn btn-primary" href="<?= e(url('/book')) ?>">Request an Appointment</a></p>
     </div>
     <div>
       <iframe class="map" title="Islamabad Medical Clinic Satwa location map" src="<?= e(CLINIC_MAP_EMBED) ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       <div class="panel">
         <h2 class="font-display" style="font-size:1.85rem;margin:0 0 0.75rem">Send a message</h2>
         <p class="muted">Please do not include sensitive medical history.</p>
-        <form class="form" method="post" action="/api/send-mail.php" data-lead-form>
+        <form class="form" method="post" action="<?= e(url('/api/send-mail.php')) ?>" data-lead-form>
           <input type="hidden" name="form" value="contact">
           <label class="hp">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
           <label>Your name <input name="name" required></label>

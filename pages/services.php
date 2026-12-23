@@ -12,9 +12,9 @@ page_hero(
 <section class="section">
   <div class="wrap wrap-default card-grid">
     <?php foreach (clinic_services() as $slug => $item): ?>
-      <a class="service-card" href="/services/<?= e($slug) ?>">
+      <a class="service-card" href="<?= e(url('/services/' . $slug)) ?>">
         <div class="bar"></div>
-        <img src="<?= e($item['image']) ?>" alt="<?= e($item['alt']) ?>">
+        <img src="<?= e(url($item['image'])) ?>" alt="<?= e($item['alt']) ?>">
         <div class="body">
           <h3><?= e($item['name']) ?></h3>
           <p><?= e($item['summary']) ?></p>

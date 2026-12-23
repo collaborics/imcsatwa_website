@@ -12,11 +12,11 @@ page_hero(
 <section class="section">
   <div class="wrap wrap-default two-col">
     <figure class="photo-round">
-      <img src="/images/lab.jpg" alt="Laboratory work">
+      <img src="<?= e(url('/images/lab.jpg')) ?>" alt="Laboratory work">
       <figcaption class="caption" style="padding:0.75rem 0">Lab services</figcaption>
     </figure>
     <figure class="photo-round">
-      <img src="/images/xray.jpg" alt="Clinician reviewing an X-ray">
+      <img src="<?= e(url('/images/xray.jpg')) ?>" alt="Clinician reviewing an X-ray">
       <figcaption class="caption" style="padding:0.75rem 0">Radiology / X-ray</figcaption>
     </figure>
   </div>

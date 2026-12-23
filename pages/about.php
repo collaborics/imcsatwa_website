@@ -10,7 +10,7 @@ page_hero(
 ?>
 <section class="section">
   <div class="wrap wrap-default split">
-    <div class="photo-round"><img src="/images/lab.jpg" alt="Laboratory work at a medical clinic"></div>
+    <div class="photo-round"><img src="<?= e(url('/images/lab.jpg')) ?>" alt="Laboratory work at a medical clinic"></div>
     <div>
       <p class="eyebrow">Story</p>
       <h2 class="h2">Locate nearby medical clinics and services.</h2>
@@ -54,7 +54,7 @@ page_hero(
       <h2 class="h2">Lab and radiology services</h2>
       <p class="muted">The clinic lists lab services, radiology services, X-ray and ultrasound. Photographs here are the clinic-site images used for those services.</p>
     </div>
-    <div class="photo-round"><img src="/images/xray.jpg" alt="Clinician reviewing an X-ray"></div>
+    <div class="photo-round"><img src="<?= e(url('/images/xray.jpg')) ?>" alt="Clinician reviewing an X-ray"></div>
   </div>
 </section>
 <?php

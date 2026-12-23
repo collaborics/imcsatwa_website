@@ -14,7 +14,7 @@ page_hero(
     <div class="empty">
       <h2 class="h2">Packages are not listed yet</h2>
       <p class="muted">Islamabad Medical Clinic has not supplied a verified package list for this website. Call <?= e(CLINIC_PHONE_DISPLAY) ?> or send a message if you want to ask about current reviews or tests.</p>
-      <p><a class="btn btn-primary" href="/contact">Contact the clinic</a></p>
+      <p><a class="btn btn-primary" href="<?= e(url('/contact')) ?>">Contact the clinic</a></p>
     </div>
   </div>
 </section>

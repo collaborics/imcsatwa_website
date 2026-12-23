@@ -12,7 +12,7 @@ page_hero(
 <section class="section">
   <div class="wrap wrap-default doctor-grid">
     <?php foreach (clinic_doctors() as $slug => $name): ?>
-      <a class="doctor-card" href="/doctors/<?= e($slug) ?>">
+      <a class="doctor-card" href="<?= e(url('/doctors/' . $slug)) ?>">
         <div class="doctor-avatar"><?= e(str_replace('Doctor ', '', $name)) ?></div>
         <h2 class="h3"><?= e($name) ?></h2>
         <p class="muted">Islamabad Medical Clinic, Satwa</p>

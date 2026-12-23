@@ -34,7 +34,7 @@ page_hero(
     <?php if ($slug === 'insurance'): ?>
       <div class="insure-grid">
         <?php foreach (clinic_insurance() as $item): ?>
-          <img src="/images/insurance/<?= e($item['file']) ?>" alt="<?= e($item['alt']) ?>">
+          <img src="<?= e(url('/images/insurance/' . $item['file'])) ?>" alt="<?= e($item['alt']) ?>">
         <?php endforeach; ?>
       </div>
     <?php endif; ?>

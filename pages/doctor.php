@@ -20,7 +20,7 @@ page_hero(
       <div class="doctor-avatar"><?= e(str_replace('Doctor ', '', $doctor['name'])) ?></div>
       <h2 class="h2"><?= e($doctor['name']) ?></h2>
       <p class="muted">Islamabad Medical Clinic, Satwa, Dubai.</p>
-      <p><a class="btn btn-primary" href="/book?doctor=<?= e($doctor['slug']) ?>">Request an Appointment</a></p>
+      <p><a class="btn btn-primary" href="<?= e(url('/book?doctor=' . $doctor['slug'])) ?>">Request an Appointment</a></p>
     </div>
   </div>
 </section>

@@ -30,7 +30,8 @@
       const data = new FormData(form);
       if (status) status.textContent = "Sending…";
       try {
-        const response = await fetch("/api/send-mail.php", {
+        const prefix = document.body.getAttribute("data-asset-prefix") || "";
+        const response = await fetch(prefix + "api/send-mail.php", {
           method: "POST",
           body: data,
           headers: { Accept: "application/json" },

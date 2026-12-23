@@ -12,7 +12,7 @@ page_hero(
 <section class="section">
   <div class="wrap wrap-default two-col">
     <?php foreach (patient_pages() as $slug => $page): ?>
-      <a class="panel" href="/patient-information/<?= e($slug) ?>" style="text-decoration:none;color:inherit">
+      <a class="panel" href="<?= e(url('/patient-information/' . $slug)) ?>" style="text-decoration:none;color:inherit">
         <p class="eyebrow"><?= e($page['eyebrow']) ?></p>
         <h2 class="font-display" style="font-size:1.85rem;margin:0.75rem 0 0"><?= e($page['title']) ?></h2>
         <p class="muted"><?= e($page['summary']) ?></p>
