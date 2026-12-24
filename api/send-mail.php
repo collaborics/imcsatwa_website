@@ -49,7 +49,7 @@ $to = 'hr.imcsatwa@gmail.com';
 $subject = 'Website ' . $type . ' from ' . $name;
 $body = implode("\n", $lines);
 $headers = [
-    'From: Islamabad Medical Clinic <' . $to . '>',
+    'From: Islamabad Medical Clinic Satwa <' . $to . '>',
     'Reply-To: ' . ($email !== '' ? $email : $to),
     'Content-Type: text/plain; charset=UTF-8',
 ];

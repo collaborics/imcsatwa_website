@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Clinic graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <rect x="170" y="120" width="300" height="210" rx="18" fill="#fff"/>
+  <path d="M150 140 L320 48 L490 140" fill="#2A6794"/>
+  <rect x="286" y="176" width="68" height="68" rx="8" fill="#A15A52"/>
+  <path d="M320 190v40M300 210h40" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <rect x="206" y="262" width="52" height="68" rx="6" fill="#2A6794"/>
+  <rect x="382" y="262" width="52" height="68" rx="6" fill="#2A6794"/>
+</svg>

@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-render_header('Facilities', 'Facilities related to services listed by Islamabad Medical Clinic in Satwa.');
+render_header('Facilities', 'Facilities related to services listed by Islamabad Medical Clinic Satwa.');
 page_hero(
     'Facilities',
     'Lab and radiology services',

@@ -5,7 +5,7 @@ $selectedDoctor = (string) ($_GET['doctor'] ?? '');
 $serviceNames = array_map(static fn(array $item): string => $item['name'], clinic_services());
 $selectedServiceName = clinic_services()[$selectedService]['name'] ?? '';
 $selectedDoctorName = clinic_doctors()[$selectedDoctor] ?? '';
-render_header('Book an Appointment', 'Request an appointment at Islamabad Medical Clinic in Satwa, Dubai.');
+render_header('Book an Appointment', 'Request an appointment at Islamabad Medical Clinic Satwa, Dubai.');
 page_hero(
     'Appointments',
     'Request a visit. We will confirm it.',

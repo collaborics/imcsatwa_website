@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient, quality walk-in clinic. Open 7 days a week, weekends and evenings, most holidays.');
+render_header(CLINIC_NAME, 'Islamabad Medical Clinic Satwa, Dubai. Convenient, quality walk-in clinic. Open 7 days a week, weekends and evenings, most holidays.');
 ?>
 <section class="hero">
   <div class="wrap wrap-wide hero-grid">
@@ -17,7 +17,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
     </div>
     <figure>
       <div class="hero-photo">
-        <img class="hero-main" src="<?= e(url('/images/doctor-main.png')) ?>" alt="Doctor at Islamabad Medical Clinic" width="649" height="1080">
+        <img class="hero-main" src="<?= e(url('/images/doctor-main.png')) ?>" alt="Doctor at Islamabad Medical Clinic Satwa" width="649" height="1080">
         <div class="hero-thumbs">
           <img src="<?= e(url('/images/xray.jpg')) ?>" alt="Clinician reviewing an X-ray">
           <img src="<?= e(url('/images/lab.jpg')) ?>" alt="Laboratory bench">
@@ -52,7 +52,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
       <div>
         <p class="eyebrow">Care under one roof</p>
         <h2 class="h2">Healthcare services in Dubai</h2>
-        <p class="lead">Services listed by Islamabad Medical Clinic.</p>
+        <p class="lead">Services listed by Islamabad Medical Clinic Satwa.</p>
       </div>
       <a class="btn btn-secondary" href="<?= e(url('/services')) ?>">Explore Services</a>
     </div>
@@ -77,7 +77,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
     <div>
       <p class="eyebrow" style="color:var(--secondary-on-dark)">The clinic</p>
       <h2 class="h2">Quality health care in Satwa.</h2>
-      <p>Islamabad Medical Clinic is all set with qualified, professional and competent doctors, nurses and staff, providing a high quality and very affordable treatment to patients.</p>
+      <p>Islamabad Medical Clinic Satwa is all set with qualified, professional and competent doctors, nurses and staff, providing a high quality and very affordable treatment to patients.</p>
       <div style="margin-top:2rem"><a class="btn btn-inverse" href="<?= e(url('/about')) ?>">About the clinic</a></div>
     </div>
     <div class="photo-round"><img src="<?= e(url('/images/xray.jpg')) ?>" alt="Clinician reviewing an X-ray"></div>
@@ -94,7 +94,7 @@ render_header(CLINIC_NAME, 'Islamabad Medical Clinic in Satwa, Dubai. Convenient
         <a class="doctor-card" href="<?= e(url('/doctors/' . $slug)) ?>">
           <div class="doctor-avatar"><?= e(str_replace('Doctor ', '', $name)) ?></div>
           <h3 class="h3"><?= e($name) ?></h3>
-          <p class="muted">Islamabad Medical Clinic</p>
+          <p class="muted">Islamabad Medical Clinic Satwa</p>
         </a>
       <?php endforeach; ?>
     </div>

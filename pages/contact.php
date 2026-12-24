@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-render_header('Contact', 'Contact Islamabad Medical Clinic in Satwa, Dubai.');
+render_header('Contact', 'Contact Islamabad Medical Clinic Satwa, Dubai.');
 page_hero(
     'Contact',
     'Find the clinic, or start a conversation.',

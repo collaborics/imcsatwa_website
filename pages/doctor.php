@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 /** @var array $doctor */
-render_header($doctor['name'], $doctor['name'] . ' at Islamabad Medical Clinic in Satwa, Dubai.');
+render_header($doctor['name'], $doctor['name'] . ' at Islamabad Medical Clinic Satwa, Dubai.');
 page_hero(
     'Doctors',
     $doctor['name'],
@@ -19,7 +19,7 @@ page_hero(
     <div class="panel">
       <div class="doctor-avatar"><?= e(str_replace('Doctor ', '', $doctor['name'])) ?></div>
       <h2 class="h2"><?= e($doctor['name']) ?></h2>
-      <p class="muted">Islamabad Medical Clinic, Satwa, Dubai.</p>
+      <p class="muted">Islamabad Medical Clinic Satwa, Dubai.</p>
       <p><a class="btn btn-primary" href="<?= e(url('/book?doctor=' . $doctor['slug'])) ?>">Request an Appointment</a></p>
     </div>
   </div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Gynecologist graphic">
+  <rect width="640" height="420" fill="#F6F8FA"/>
+  <circle cx="150" cy="100" r="110" fill="#A15A52" opacity="0.12"/>
+  <circle cx="520" cy="320" r="120" fill="#2A6794" opacity="0.12"/>
+  <rect x="176" y="70" width="288" height="280" rx="28" fill="#fff"/>
+  <circle cx="320" cy="188" r="62" fill="none" stroke="#2A6794" stroke-width="16"/>
+  <path d="M320 250v78" stroke="#2A6794" stroke-width="16" stroke-linecap="round"/>
+  <path d="M286 292h68" stroke="#A15A52" stroke-width="16" stroke-linecap="round"/>
+</svg>

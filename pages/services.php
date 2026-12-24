@@ -1,10 +1,10 @@
 <?php
 declare(strict_types=1);
-render_header('Services', 'Services listed by Islamabad Medical Clinic in Satwa, Dubai.');
+render_header('Services', 'Services listed by Islamabad Medical Clinic Satwa, Dubai.');
 page_hero(
     'Services',
     'Healthcare services, clearly organised.',
-    'These are the services listed for Islamabad Medical Clinic. Confirm current availability with the clinic.',
+    'These are the services listed for Islamabad Medical Clinic Satwa. Confirm current availability with the clinic.',
     [['label' => 'Home', 'href' => '/'], ['label' => 'Services']],
     'services'
 );

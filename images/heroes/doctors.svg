@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Doctors graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <circle cx="320" cy="150" r="54" fill="#2A6794"/>
+  <path d="M214 318c16-62 52-92 106-92s90 30 106 92" fill="#2A6794"/>
+  <circle cx="188" cy="176" r="36" fill="#A15A52"/>
+  <path d="M118 318c10-42 34-64 70-64 18 0 34 6 46 18" fill="#A15A52"/>
+  <circle cx="452" cy="176" r="36" fill="#1F5074"/>
+  <path d="M430 272c12-12 28-18 46-18 36 0 60 22 70 64" fill="#1F5074"/>
+</svg>

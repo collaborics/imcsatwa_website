@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="General practitioner graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <circle cx="470" cy="90" r="120" fill="#2A6794" opacity="0.12"/>
+  <circle cx="120" cy="340" r="90" fill="#A15A52" opacity="0.12"/>
+  <rect x="168" y="78" width="304" height="264" rx="28" fill="#fff"/>
+  <path d="M248 168c0-40 32-72 72-72s72 32 72 72v18" fill="none" stroke="#2A6794" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="248" cy="214" r="22" fill="#2A6794"/>
+  <circle cx="392" cy="214" r="22" fill="#2A6794"/>
+  <path d="M320 236v42" stroke="#2A6794" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="320" cy="300" r="28" fill="#A15A52"/>
+  <circle cx="320" cy="300" r="12" fill="#fff"/>
+</svg>

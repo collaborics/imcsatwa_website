@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-render_header('Cookie Policy', 'How cookies are used on the Islamabad Medical Clinic website.');
+render_header('Cookie Policy', 'How cookies are used on the Islamabad Medical Clinic Satwa website.');
 page_hero('Legal', 'Cookie Policy', '', [['label' => 'Home', 'href' => '/'], ['label' => 'Cookie Policy']], 'legal');
 ?>
 <section class="section">

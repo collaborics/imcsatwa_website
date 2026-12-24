@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-const CLINIC_NAME = 'Islamabad Medical Clinic';
-const CLINIC_LEGAL = 'Islamabad Medical Clinic LLC (Br.)';
+const CLINIC_NAME = 'Islamabad Medical Clinic Satwa';
+const CLINIC_LEGAL = 'Islamabad Medical Clinic Satwa LLC (Br.)';
 const CLINIC_PHONE_DISPLAY = '+971 (04) 388 6432';
 const CLINIC_PHONE_TEL = '+97143886432';
 const CLINIC_EMAIL = 'hr.imcsatwa@gmail.com';
@@ -11,7 +11,7 @@ const CLINIC_WHATSAPP = '971565402523';
 const CLINIC_ADDRESS = 'Office No. 305, Back Side, Al Maya Building, Satwa, Dubai, UAE';
 const CLINIC_MAPS = 'https://www.google.com/maps/search/?api=1&query=Islamabad+Medical+Clinic+Satwa+Dubai';
 const CLINIC_MAP_EMBED = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.104977874384!2d55.2730689!3d25.228921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43da5bdba2af%3A0x6083da191d0f141a!2sIslamabad%20Medical%20Clinic%20Satwa!5e0!3m2!1sen!2sae!4v1700000000000';
-const CLINIC_COPYRIGHT = 'Copyright © 2024 Islamabad Medical Clinic LLC (Br.) | Dubai. All Rights Reserved';
+const CLINIC_COPYRIGHT = 'Copyright © 2024 Islamabad Medical Clinic Satwa LLC (Br.) | Dubai. All Rights Reserved';
 
 function clinic_hours(): array
 {
@@ -30,65 +30,103 @@ function clinic_hours(): array
 function clinic_services(): array
 {
     return [
+        'general-practitioner' => [
+            'name' => 'General Practitioner (GP)',
+            'summary' => 'General practitioner visits listed for the clinic in Satwa.',
+            'image' => '/images/heroes/gp.svg',
+            'alt' => 'Graphic for general practitioner visits',
+            'hero' => 'gp',
+        ],
+        'gynecologist' => [
+            'name' => 'Gynecologist (Gyn)',
+            'summary' => 'Gynecologist visits listed for the clinic in Satwa.',
+            'image' => '/images/heroes/gyn.svg',
+            'alt' => 'Graphic for gynecologist visits',
+            'hero' => 'gyn',
+        ],
+        'dental' => [
+            'name' => 'Dental',
+            'summary' => 'Dental visits listed for the clinic in Satwa.',
+            'image' => '/images/heroes/dental.svg',
+            'alt' => 'Graphic for dental visits',
+            'hero' => 'dental',
+        ],
+        'radiologist' => [
+            'name' => 'Radiologist',
+            'summary' => 'Radiologist services listed for the clinic in Satwa.',
+            'image' => '/images/heroes/radiology.svg',
+            'alt' => 'Graphic for radiologist services',
+            'hero' => 'radiology',
+        ],
         'general-medicine' => [
             'name' => 'General Medicine',
             'summary' => 'Walk-in general medicine at the clinic in Satwa.',
             'image' => '/images/lab.jpg',
             'alt' => 'Clinical laboratory work',
+            'hero' => 'gp',
         ],
         'minor-surgical-procedures' => [
             'name' => 'Minor Surgical Procedures',
             'summary' => 'Minor surgical procedures listed among the clinic services.',
             'image' => '/images/lab.jpg',
             'alt' => 'Clinical laboratory work',
+            'hero' => 'procedure',
         ],
         'lab-services' => [
             'name' => 'Lab Services',
-            'summary' => 'Laboratory services at Islamabad Medical Clinic.',
+            'summary' => 'Laboratory services at Islamabad Medical Clinic Satwa.',
             'image' => '/images/lab.jpg',
             'alt' => 'Clinical laboratory work',
+            'hero' => 'lab',
         ],
         'nail-extraction' => [
             'name' => 'Nail Extraction',
             'summary' => 'Nail extraction listed among the clinic services.',
             'image' => '/images/xray.jpg',
             'alt' => 'Clinician reviewing an X-ray',
+            'hero' => 'procedure',
         ],
         'radiology-services' => [
             'name' => 'Radiology Services',
             'summary' => 'Radiology services at the clinic in Satwa.',
             'image' => '/images/xray.jpg',
             'alt' => 'Clinician reviewing an X-ray',
+            'hero' => 'radiology',
         ],
         'abscess' => [
             'name' => 'Abscess',
             'summary' => 'Abscess care listed among the clinic services.',
             'image' => '/images/lab.jpg',
             'alt' => 'Clinical laboratory work',
+            'hero' => 'procedure',
         ],
         'x-ray' => [
             'name' => 'X-Ray',
-            'summary' => 'X-ray services at Islamabad Medical Clinic.',
+            'summary' => 'X-ray services at Islamabad Medical Clinic Satwa.',
             'image' => '/images/xray.jpg',
             'alt' => 'Clinician reviewing an X-ray',
+            'hero' => 'xray',
         ],
         'ultrasound' => [
             'name' => 'Ultrasound',
             'summary' => 'Ultrasound listed among the clinic radiology services.',
             'image' => '/images/xray.jpg',
             'alt' => 'Clinician reviewing an X-ray',
+            'hero' => 'radiology',
         ],
         'wound-care' => [
             'name' => 'Wound Care',
             'summary' => 'Wound care listed among the clinic services.',
             'image' => '/images/lab.jpg',
             'alt' => 'Clinical laboratory work',
+            'hero' => 'procedure',
         ],
         'minor-sutures' => [
             'name' => 'Minor Sutures',
             'summary' => 'Minor sutures listed among the clinic services.',
             'image' => '/images/xray.jpg',
             'alt' => 'Clinician reviewing an X-ray',
+            'hero' => 'procedure',
         ],
     ];
 }
@@ -185,11 +223,11 @@ function patient_pages(): array
         'new-patients' => [
             'eyebrow' => 'Your first visit',
             'title' => 'New patients',
-            'summary' => 'What to expect when you come to Islamabad Medical Clinic for the first time.',
+            'summary' => 'What to expect when you come to Islamabad Medical Clinic Satwa for the first time.',
             'sections' => [
                 [
                     'heading' => 'Walk-in clinic',
-                    'body' => 'Islamabad Medical Clinic is a walk-in clinic in Satwa, Dubai. You can call, WhatsApp, or send an appointment request before you arrive.',
+                    'body' => 'Islamabad Medical Clinic Satwa is a walk-in clinic in Satwa, Dubai. You can call, WhatsApp, or send an appointment request before you arrive.',
                 ],
                 [
                     'heading' => 'What to bring',
@@ -249,14 +287,14 @@ function patient_pages(): array
                 ],
                 [
                     'heading' => 'Partners shown on the current clinic site',
-                    'body' => 'The current Islamabad Medical Clinic website lists these insurance partners. Confirm your own cover with the clinic before a visit.',
+                    'body' => 'The current Islamabad Medical Clinic Satwa website lists these insurance partners. Confirm your own cover with the clinic before a visit.',
                 ],
             ],
         ],
         'faqs' => [
             'eyebrow' => 'Help',
             'title' => 'Frequently asked questions',
-            'summary' => 'Clear answers about visiting Islamabad Medical Clinic in Satwa.',
+            'summary' => 'Clear answers about visiting Islamabad Medical Clinic Satwa.',
             'sections' => [
                 [
                     'heading' => 'Common questions',

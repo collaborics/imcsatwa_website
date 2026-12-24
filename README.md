@@ -1,8 +1,8 @@
 # Islamabad Medical Clinic Satwa
 
-Website for Islamabad Medical Clinic LLC (Br.), Satwa, Dubai.
+Website for Islamabad Medical Clinic Satwa LLC (Br.), Satwa, Dubai.
 
-The layout follows the Clinova clinic theme: sticky header, display headings, page heroes, service cards, booking, patient information and a dark footer. Branding, colours and copy are Islamabad Medical Clinic, not Clinova.
+The layout follows the Clinova clinic theme: sticky header, display headings, page heroes, service cards, booking, patient information and a dark footer. Branding, colours and copy are Islamabad Medical Clinic Satwa, not Clinova.
 
 The site is PHP, HTML, CSS and JavaScript. Ordinary PHP shared hosting can serve it without Node.
 

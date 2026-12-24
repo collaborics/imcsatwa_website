@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Clinic procedure graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <rect x="150" y="150" width="340" height="120" rx="60" fill="#fff"/>
+  <rect x="196" y="188" width="248" height="44" rx="22" fill="#2A6794"/>
+  <circle cx="214" cy="210" r="28" fill="#A15A52"/>
+  <circle cx="426" cy="210" r="28" fill="#1F5074"/>
+</svg>

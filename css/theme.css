@@ -127,7 +127,7 @@ a { color: inherit; }
   font-weight: 600;
   color: var(--ink);
 }
-.logo span { display: inline-flex; gap: 0.35rem; }
+.logo span { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; max-width: 16rem; line-height: 1.2; }
 .logo em { font-style: normal; color: var(--secondary); }
 .logo-light, .logo-light span { color: #fff; }
 .logo-light em { color: var(--secondary-on-dark); }
@@ -225,12 +225,22 @@ a { color: inherit; }
 .hero-art {
   min-height: 13rem;
   border-radius: 12px;
+  overflow: hidden;
   background:
     radial-gradient(circle at 20% 20%, rgb(42 103 148 / 0.16), transparent 45%),
     radial-gradient(circle at 80% 70%, rgb(161 90 82 / 0.10), transparent 40%),
     linear-gradient(160deg, var(--primary-soft), #fff);
 }
-@media (min-width: 1024px) { .hero-art { min-height: 22rem; } }
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 13rem;
+  object-fit: cover;
+}
+@media (min-width: 1024px) {
+  .hero-art, .hero-art img { min-height: 22rem; }
+}
 
 .section { padding: 5rem 0; }
 .section-cream { background: var(--cream); }

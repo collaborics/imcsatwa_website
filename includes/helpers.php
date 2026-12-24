@@ -77,6 +77,31 @@ function wave_mark(): string
     return '<svg class="wave" viewBox="0 0 52 18" fill="none" aria-hidden="true"><path d="M2 5c5-3.5 9 3.5 14 0s9 3.5 14 0 9 3.5 14 0 6 2 6 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M2 9c5-3.5 9 3.5 14 0s9 3.5 14 0 9 3.5 14 0 6 2 6 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M2 13c5-3.5 9 3.5 14 0s9 3.5 14 0 9 3.5 14 0 6 2 6 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
 }
 
+function hero_graphic(string $art): array
+{
+    $graphics = [
+        'clinic' => ['src' => '/images/heroes/clinic.svg', 'alt' => 'Clinic graphic'],
+        'about' => ['src' => '/images/heroes/clinic.svg', 'alt' => 'Clinic graphic'],
+        'services' => ['src' => '/images/heroes/services.svg', 'alt' => 'Services graphic'],
+        'doctors' => ['src' => '/images/heroes/doctors.svg', 'alt' => 'Doctors graphic'],
+        'packages' => ['src' => '/images/heroes/packages.svg', 'alt' => 'Health packages graphic'],
+        'patients' => ['src' => '/images/heroes/patients.svg', 'alt' => 'Patient information graphic'],
+        'reviews' => ['src' => '/images/heroes/reviews.svg', 'alt' => 'Reviews graphic'],
+        'contact' => ['src' => '/images/heroes/contact.svg', 'alt' => 'Contact graphic'],
+        'book' => ['src' => '/images/heroes/book.svg', 'alt' => 'Appointment graphic'],
+        'facilities' => ['src' => '/images/heroes/facilities.svg', 'alt' => 'Facilities graphic'],
+        'legal' => ['src' => '/images/heroes/legal.svg', 'alt' => 'Website policy graphic'],
+        'gp' => ['src' => '/images/heroes/gp.svg', 'alt' => 'General practitioner graphic'],
+        'gyn' => ['src' => '/images/heroes/gyn.svg', 'alt' => 'Gynecologist graphic'],
+        'dental' => ['src' => '/images/heroes/dental.svg', 'alt' => 'Dental graphic'],
+        'radiology' => ['src' => '/images/heroes/radiology.svg', 'alt' => 'Radiology graphic'],
+        'lab' => ['src' => '/images/lab.jpg', 'alt' => 'Laboratory work'],
+        'xray' => ['src' => '/images/xray.jpg', 'alt' => 'Clinician reviewing an X-ray'],
+        'procedure' => ['src' => '/images/heroes/procedure.svg', 'alt' => 'Clinic procedure graphic'],
+    ];
+    return $graphics[$art] ?? $graphics['clinic'];
+}
+
 function page_hero(string $eyebrow, string $title, string $description, array $crumbs, string $art = 'clinic'): void
 {
     echo '<section class="page-hero"><div class="wrap wrap-default hero-grid">';
@@ -102,7 +127,10 @@ function page_hero(string $eyebrow, string $title, string $description, array $c
         echo '<p class="lead">' . e($description) . '</p>';
     }
     echo '</div>';
-    echo '<div class="hero-art hero-art-' . e($art) . '" aria-hidden="true"></div>';
+    $hero = hero_graphic($art);
+    echo '<div class="hero-art hero-art-' . e($art) . '">';
+    echo '<img src="' . e(url($hero['src'])) . '" alt="' . e($hero['alt']) . '">';
+    echo '</div>';
     echo '</div></section>';
 }
 
@@ -143,7 +171,7 @@ function render_header(string $title, string $description): void
     <div class="wrap wrap-wide header-row">
       <a class="logo" href="<?= e(url('/')) ?>" aria-label="<?= e(CLINIC_NAME) ?> home">
         <img src="<?= e(url('/images/logo.svg')) ?>" alt="" width="42" height="42">
-        <span>Islamabad <em>Medical Clinic</em></span>
+        <span>Islamabad Medical Clinic <em>Satwa</em></span>
       </a>
       <nav class="nav-desktop" aria-label="Primary">
         <?php foreach (primary_nav() as $item): ?>
@@ -161,7 +189,7 @@ function render_header(string $title, string $description): void
   <dialog class="menu-dialog" data-menu>
     <div class="menu-panel">
       <div class="menu-top">
-        <a class="logo" href="<?= e(url('/')) ?>"><img src="<?= e(url('/images/logo.svg')) ?>" alt="" width="42" height="42"><span>Islamabad <em>Medical Clinic</em></span></a>
+        <a class="logo" href="<?= e(url('/')) ?>"><img src="<?= e(url('/images/logo.svg')) ?>" alt="" width="42" height="42"><span>Islamabad Medical Clinic <em>Satwa</em></span></a>
         <button class="icon-btn" type="button" data-close-menu aria-label="Close menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
       <nav class="nav-mobile" aria-label="Mobile">
@@ -193,7 +221,7 @@ function render_footer(): void
       <div>
         <a class="logo logo-light" href="<?= e(url('/')) ?>">
           <img src="<?= e(url('/images/logo.svg')) ?>" alt="" width="42" height="42">
-          <span>Islamabad <em>Medical Clinic</em></span>
+          <span>Islamabad Medical Clinic <em>Satwa</em></span>
         </a>
         <p>Convenient, quality walk-in clinic in the heart of Dubai.</p>
       </div>

@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-render_header('Patient Information', 'Practical guidance for visiting Islamabad Medical Clinic in Satwa, Dubai.');
+render_header('Patient Information', 'Practical guidance for visiting Islamabad Medical Clinic Satwa, Dubai.');
 page_hero(
     'Patient information',
     'Useful details, without the clutter.',

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Contact graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <path d="M320 78c-62 0-112 48-112 108 0 78 112 156 112 156s112-78 112-156c0-60-50-108-112-108z" fill="#2A6794"/>
+  <circle cx="320" cy="184" r="36" fill="#fff"/>
+  <circle cx="320" cy="184" r="16" fill="#A15A52"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Reviews graphic">
+  <rect width="640" height="420" fill="#F6F8FA"/>
+  <rect x="120" y="96" width="400" height="150" rx="22" fill="#fff"/>
+  <path d="M188 246 L168 292 L236 246" fill="#fff"/>
+  <circle cx="188" cy="168" r="18" fill="#2A6794"/>
+  <rect x="226" y="150" width="230" height="14" rx="7" fill="#DDE4EA"/>
+  <rect x="226" y="182" width="170" height="14" rx="7" fill="#DDE4EA"/>
+</svg>

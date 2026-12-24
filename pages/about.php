@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
-render_header('About', 'About Islamabad Medical Clinic, a walk-in clinic in Satwa, Dubai.');
+render_header('About', 'About Islamabad Medical Clinic Satwa, a walk-in clinic in Satwa, Dubai.');
 page_hero(
     'About the clinic',
     'Convenient, quality walk-in care in Satwa.',
-    'Islamabad Medical Clinic is a walk-in clinic in the heart of Dubai, open 7 days a week, weekends and evenings, most holidays.',
-    [['label' => 'Home', 'href' => '/'], ['label' => 'About']]
+    'Islamabad Medical Clinic Satwa is a walk-in clinic in the heart of Dubai, open 7 days a week, weekends and evenings, most holidays.',
+    [['label' => 'Home', 'href' => '/'], ['label' => 'About']],
+    'about'
 );
 ?>
 <section class="section">
@@ -14,8 +15,8 @@ page_hero(
     <div>
       <p class="eyebrow">Story</p>
       <h2 class="h2">Locate nearby medical clinics and services.</h2>
-      <p class="muted">Islamabad Medical Clinic is all set with Qualified, Professional and Competent Doctor and Nurses and Staff Providing a high quality and very affordable treatment to our Patients.</p>
-      <p class="muted">Islamabad Medical Clinic has a team of highly competent and professional doctors and staff, providing affordable and cost-effective medical treatment in a caring and patient-focused environment.</p>
+      <p class="muted">Islamabad Medical Clinic Satwa is all set with Qualified, Professional and Competent Doctor and Nurses and Staff Providing a high quality and very affordable treatment to our Patients.</p>
+      <p class="muted">Islamabad Medical Clinic Satwa has a team of highly competent and professional doctors and staff, providing affordable and cost-effective medical treatment in a caring and patient-focused environment.</p>
     </div>
   </div>
 </section>
