@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Health packages graphic">
+  <rect width="640" height="420" fill="#F6F8FA"/>
+  <rect x="168" y="86" width="304" height="248" rx="22" fill="#fff"/>
+  <rect x="168" y="86" width="304" height="54" rx="22" fill="#2A6794"/>
+  <rect x="206" y="176" width="228" height="16" rx="8" fill="#DDE4EA"/>
+  <rect x="206" y="214" width="180" height="16" rx="8" fill="#DDE4EA"/>
+  <rect x="206" y="252" width="204" height="16" rx="8" fill="#DDE4EA"/>
+  <circle cx="430" cy="300" r="28" fill="#A15A52"/>
+</svg>

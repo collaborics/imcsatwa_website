@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Dental graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <circle cx="500" cy="80" r="100" fill="#2A6794" opacity="0.12"/>
+  <rect x="188" y="64" width="264" height="292" rx="28" fill="#fff"/>
+  <path d="M250 150c0-36 28-62 70-62s70 26 70 62c0 28-10 46-18 78-8 30-14 78-28 78s-16-40-24-40-12 40-24 40-20-48-28-78c-8-32-18-50-18-78z" fill="#2A6794"/>
+  <path d="M286 148c8-16 22-24 34-24" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>

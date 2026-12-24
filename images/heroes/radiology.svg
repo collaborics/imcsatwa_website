@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Radiology graphic">
+  <rect width="640" height="420" fill="#F6F8FA"/>
+  <rect x="150" y="58" width="340" height="304" rx="24" fill="#243038"/>
+  <rect x="178" y="86" width="284" height="248" rx="12" fill="#1B252C"/>
+  <circle cx="320" cy="196" r="78" fill="none" stroke="#E6F0F6" stroke-width="10"/>
+  <path d="M320 118v156M242 196h156" stroke="#A15A52" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="320" cy="196" r="18" fill="#E6F0F6"/>
+</svg>

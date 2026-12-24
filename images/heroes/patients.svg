@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Patient information graphic">
+  <rect width="640" height="420" fill="#E6F0F6"/>
+  <rect x="196" y="58" width="248" height="304" rx="18" fill="#fff"/>
+  <rect x="228" y="98" width="184" height="18" rx="9" fill="#2A6794"/>
+  <rect x="228" y="146" width="184" height="12" rx="6" fill="#DDE4EA"/>
+  <rect x="228" y="178" width="150" height="12" rx="6" fill="#DDE4EA"/>
+  <rect x="228" y="210" width="168" height="12" rx="6" fill="#DDE4EA"/>
+  <circle cx="252" cy="286" r="16" fill="#A15A52"/>
+  <rect x="280" y="278" width="120" height="16" rx="8" fill="#DDE4EA"/>
+</svg>
